@@ -4,7 +4,7 @@
 
 A bilingual (Arabic / English) one-page website that introduces Egypt: historical and coastal destinations, heritage and culture, and a small trip planner.
 
-**الموقع:** https://mayar.vercel.app
+**الموقع:** https://mayar-ibrahim.vercel.app
 
 ## التقنيات
 
